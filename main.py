@@ -1,7 +1,7 @@
 import os
 
-# One word for the whole internet: the compulsion to pull to refresh.
-WORD = "Refreshaholic"
+# One word for the whole internet: the apocalypse of open tabs.
+WORD = "Tabpocalypse"
 MAX_CHARS = 30
 
 if len(WORD) > MAX_CHARS:
